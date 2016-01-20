@@ -19,7 +19,7 @@ import SpeechAndroid from 'react-native-android-voice';
 and afterwards call the startSpeech method on a click of a button for example.
 
 ```javascript
-class SpeechTest extends Component {    
+class VoiceTest extends Component {    
     async _onPressButton(){
         try{
             var spokenText = await SpeechAndroid.startSpeech();
@@ -31,20 +31,20 @@ class SpeechTest extends Component {
     render() {
         return (
             <View style={styles.container}>
-        <Text style={styles.welcome}>
-          Welcome to React Native!
-        </Text>
-        <Text style={styles.instructions}>
-          To get started, edit index.android.js
-        </Text>
-        <Text style={styles.instructions}>
-          Shake or press menu button for dev menu
-        </Text>
-        <TouchableHighlight onPress={this._onPressButton}>
-          <Text style={styles.instructions}>Teste</Text>
-        </TouchableHighlight>
-      </View>
-    );
-  }
+                <Text style={styles.welcome}>
+                    Welcome to React Native!
+                </Text>
+                <Text style={styles.instructions}>
+                    To get started, edit index.android.js
+                </Text>
+                <Text style={styles.instructions}>
+                    Shake or press menu button for dev menu
+                </Text>
+                <TouchableHighlight onPress={this._onPressButton}>
+                    <Text style={styles.instructions}>Speak</Text>
+                </TouchableHighlight>
+            </View>
+        );
+     }
 }
 ```
